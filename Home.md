@@ -1,0 +1,1 @@
+Way : System will read record one by one from source database and insert/convert record one by one to the destination database/databases in real time.The progress and state of ongoing process will be reflected in dashboard in real time.
